@@ -112,6 +112,7 @@ a {
 
 .skills-list li, .languages-list li {
     background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
     margin-bottom: 8px;
     padding: 8px 12px;
     border-radius: 4px;
