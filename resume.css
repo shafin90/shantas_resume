@@ -1,0 +1,245 @@
+:root {
+    --primary-color: #1a3a5f;
+    --secondary-color: #2c3e50;
+    --accent-color: #3498db;
+    --text-color: #333;
+    --light-text: #666;
+    --bg-color: #f4f7f6;
+    --white: #ffffff;
+    --sidebar-bg: #1a3a5f;
+    --sidebar-text: #ffffff;
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 40px;
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-color);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+/* Layout */
+.container {
+    display: flex;
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: var(--white);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    min-height: 90vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    flex: 1;
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.sidebar h1 {
+    color: var(--white);
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+}
+
+.contact-item i {
+    width: 20px;
+    color: var(--accent-color);
+}
+
+.contact-item a:hover {
+    color: var(--accent-color);
+}
+
+.sidebar h2 {
+    color: var(--white);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.skills-list, .languages-list {
+    list-style: none;
+}
+
+.skills-list li, .languages-list li {
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Main Content Styling */
+.main-content {
+    flex: 2.5;
+    padding: var(--spacing-lg);
+    background-color: var(--white);
+}
+
+.main-content section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.main-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid var(--bg-color);
+    padding-bottom: 10px;
+}
+
+.main-content h2 i {
+    color: var(--accent-color);
+}
+
+/* Timeline/Items */
+.item, .training-item, .work-item {
+    margin-bottom: 25px;
+}
+
+.item h3, .training-item h3, .work-item h3 {
+    font-size: 1.15rem;
+    color: var(--secondary-color);
+    margin-bottom: 2px;
+}
+
+.institution {
+    font-weight: 600;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+}
+
+.date {
+    font-size: 0.85rem;
+    color: var(--light-text);
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+ul {
+    padding-left: 20px;
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Special Lists */
+.research-list li, .activities-list li {
+    list-style-type: none;
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+
+.research-list li::before, .activities-list li::before {
+    content: '\f105';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: var(--spacing-md);
+    color: var(--light-text);
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+    .container {
+        flex-direction: column;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .sidebar {
+        padding: var(--spacing-md);
+        text-align: center;
+    }
+
+    .sidebar h1 {
+        font-size: 1.8rem;
+    }
+
+    .contact-info {
+        align-items: center;
+    }
+
+    .sidebar h2 {
+        border-bottom: none;
+        display: block;
+    }
+
+    .skills-list, .languages-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .skills-list li, .languages-list li {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: var(--spacing-md);
+    }
+}
